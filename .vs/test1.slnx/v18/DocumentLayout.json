@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ADMIN\\source\\repos\\test1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{06AD17D5-37A8-4F4C-A2D3-9636AA67596B}|test1\\test1.csproj|C:\\Users\\ADMIN\\source\\repos\\test1\\test1\\view\\shapeview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06AD17D5-37A8-4F4C-A2D3-9636AA67596B}|test1\\test1.csproj|solutionrelative:test1\\view\\shapeview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06AD17D5-37A8-4F4C-A2D3-9636AA67596B}|test1\\test1.csproj|C:\\Users\\ADMIN\\source\\repos\\test1\\test1\\services\\drawservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06AD17D5-37A8-4F4C-A2D3-9636AA67596B}|test1\\test1.csproj|solutionrelative:test1\\services\\drawservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06AD17D5-37A8-4F4C-A2D3-9636AA67596B}|test1\\test1.csproj|C:\\Users\\ADMIN\\source\\repos\\test1\\test1\\view\\shapeview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06AD17D5-37A8-4F4C-A2D3-9636AA67596B}|test1\\test1.csproj|solutionrelative:test1\\view\\shapeview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06AD17D5-37A8-4F4C-A2D3-9636AA67596B}|test1\\test1.csproj|C:\\Users\\ADMIN\\source\\repos\\test1\\test1\\commands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06AD17D5-37A8-4F4C-A2D3-9636AA67596B}|test1\\test1.csproj|solutionrelative:test1\\commands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06AD17D5-37A8-4F4C-A2D3-9636AA67596B}|test1\\test1.csproj|C:\\Users\\ADMIN\\source\\repos\\test1\\test1\\viewmodel\\shapeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06AD17D5-37A8-4F4C-A2D3-9636AA67596B}|test1\\test1.csproj|solutionrelative:test1\\viewmodel\\shapeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06AD17D5-37A8-4F4C-A2D3-9636AA67596B}|test1\\test1.csproj|c:\\users\\admin\\source\\repos\\test1\\test1\\utils\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06AD17D5-37A8-4F4C-A2D3-9636AA67596B}|test1\\test1.csproj|solutionrelative:test1\\utils\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Commands.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\test1\\test1\\Commands.cs",
+              "RelativeDocumentMoniker": "test1\\Commands.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\test1\\test1\\Commands.cs",
+              "RelativeToolTip": "test1\\Commands.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T14:13:24.561Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ShapeView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\test1\\test1\\View\\ShapeView.xaml.cs",
+              "RelativeDocumentMoniker": "test1\\View\\ShapeView.xaml.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\test1\\test1\\View\\ShapeView.xaml.cs",
+              "RelativeToolTip": "test1\\View\\ShapeView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T15:42:29.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ShapeView.xaml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\test1\\test1\\View\\ShapeView.xaml",
+              "RelativeDocumentMoniker": "test1\\View\\ShapeView.xaml",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\test1\\test1\\View\\ShapeView.xaml",
+              "RelativeToolTip": "test1\\View\\ShapeView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-19T15:41:33.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DrawService.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\test1\\test1\\Services\\DrawService.cs",
+              "RelativeDocumentMoniker": "test1\\Services\\DrawService.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\test1\\test1\\Services\\DrawService.cs",
+              "RelativeToolTip": "test1\\Services\\DrawService.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAuwGMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T14:54:37.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\test1\\test1\\Utils\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "test1\\Utils\\RelayCommand.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\test1\\test1\\Utils\\RelayCommand.cs",
+              "RelativeToolTip": "test1\\Utils\\RelayCommand.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T14:51:33.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ShapeViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\test1\\test1\\ViewModel\\ShapeViewModel.cs",
+              "RelativeDocumentMoniker": "test1\\ViewModel\\ShapeViewModel.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\test1\\test1\\ViewModel\\ShapeViewModel.cs",
+              "RelativeToolTip": "test1\\ViewModel\\ShapeViewModel.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowAMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T14:46:08.225Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
